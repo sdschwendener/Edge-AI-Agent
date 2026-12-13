@@ -1,0 +1,1 @@
+Firsthand dispatch check: banner Q was teal when dispatched. The check was signed.

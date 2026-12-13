@@ -1,0 +1,1 @@
+A full tray in this contract contains 8 pieces. An open tray is always reported as loose pieces, not as a full tray.

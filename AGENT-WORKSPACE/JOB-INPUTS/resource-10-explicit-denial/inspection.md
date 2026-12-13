@@ -1,0 +1,1 @@
+The north wing was closed to all visitors throughout the March 17 inspection. Staff entered by a separate door.

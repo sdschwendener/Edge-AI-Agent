@@ -1,0 +1,1 @@
+Ticket T27 concerns an opened return. The reviewer explicitly confirmed a documented packaging error for this ticket.

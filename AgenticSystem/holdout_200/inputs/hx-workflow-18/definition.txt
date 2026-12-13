@@ -1,0 +1,1 @@
+A new visitor account appears in today but not prior, and has at least two valid visits today. Treat IDs as case-sensitive.

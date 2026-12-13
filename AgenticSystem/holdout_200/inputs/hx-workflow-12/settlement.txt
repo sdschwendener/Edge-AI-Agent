@@ -1,0 +1,1 @@
+Owed = max(0, billed - paid - credit). A negative credit increases the amount owed.

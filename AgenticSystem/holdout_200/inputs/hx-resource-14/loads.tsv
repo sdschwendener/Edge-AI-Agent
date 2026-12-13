@@ -1,0 +1,6 @@
+route	kind	units	state
+amber	ship	12	ok
+ivory	return	5	ok
+amber	return	5	ok
+ivory	ship	3	ok
+amber	ship	44	void

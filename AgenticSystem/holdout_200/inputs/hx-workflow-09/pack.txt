@@ -1,0 +1,1 @@
+Use one pack per started block of 5 valid units, AFTER summing valid units within each area. Voids are excluded.

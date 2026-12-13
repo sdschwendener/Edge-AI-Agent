@@ -1,0 +1,1 @@
+On shift z reserve pool membership requires either (zone blue and distance at least 8) or an override exactly equal to yes, except that a closed seat is always excluded.

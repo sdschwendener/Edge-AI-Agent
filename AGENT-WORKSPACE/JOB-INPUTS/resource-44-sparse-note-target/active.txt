@@ -1,0 +1,2 @@
+# Confirmed East locker pickup
+The exact current reference token for the East locker pickup is MELLOW-912.

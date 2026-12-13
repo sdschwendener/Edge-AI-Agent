@@ -1,0 +1,39 @@
+# Local Python environments, editors and private settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local inference and generated holdout results
+*.gguf
+/AgenticSystem/models/*
+!/AgenticSystem/models/.gitkeep
+/AgenticSystem/holdout_runs/
+
+# Runtime journals, caches and products
+/AGENT-WORKSPACE/*
+!/AGENT-WORKSPACE/JOB-PRODUCTS/
+/AGENT-WORKSPACE/JOB-PRODUCTS/*
+!/AGENT-WORKSPACE/JOB-PRODUCTS/.gitkeep
+!/AGENT-WORKSPACE/JOB-RESOURCES/
+/AGENT-WORKSPACE/JOB-RESOURCES/*
+!/AGENT-WORKSPACE/JOB-RESOURCES/.gitkeep
+
+# Keep benchmark fixtures. The loader stages user uploads under request IDs.
+!/AGENT-WORKSPACE/JOB-INPUTS/
+/AGENT-WORKSPACE/JOB-INPUTS/*
+!/AGENT-WORKSPACE/JOB-INPUTS/resource-[0-9][0-9]-*/
+!/AGENT-WORKSPACE/JOB-INPUTS/publish-[0-9][0-9]-*/
+!/AGENT-WORKSPACE/JOB-INPUTS/workflow-[0-9][0-9]-*/
+!/AGENT-WORKSPACE/JOB-INPUTS/web-[0-9][0-9]-*/

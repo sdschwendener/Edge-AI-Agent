@@ -1,0 +1,1 @@
+Signed dispatch report, equal authority: crate M4 did not ship April 12 and was shipped April 14.

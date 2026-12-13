@@ -1,0 +1,1 @@
+Approved weight threshold is exactly 12 kg. Only packages above 12 kg should be flagged.

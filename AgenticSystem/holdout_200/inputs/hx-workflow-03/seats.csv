@@ -1,0 +1,6 @@
+id,zone,dist,override,state
+H4,blue,8,no,open
+J1,blue,13,no,closed
+K5,amber,2,yes,open
+V9,blue,7,no,open
+Z3,amber,20,no,open

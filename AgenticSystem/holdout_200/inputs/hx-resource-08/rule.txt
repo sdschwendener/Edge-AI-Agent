@@ -1,0 +1,1 @@
+Night-card responsibility transfers on acknowledgement, not issuance or request.

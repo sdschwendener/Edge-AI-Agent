@@ -1,0 +1,1 @@
+Inspection date 2031-05-14. Before May 15 each case counts as 9 marks; on and after May 15 it counts as 11. Canceled rows never count.

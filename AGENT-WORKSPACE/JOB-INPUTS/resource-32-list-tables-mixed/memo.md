@@ -1,0 +1,1 @@
+These tables cover the two storage locations.

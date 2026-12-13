@@ -1,0 +1,1 @@
+D7 retest booked. Result field explicitly records FAIL after technician review. D8 result was PASS.

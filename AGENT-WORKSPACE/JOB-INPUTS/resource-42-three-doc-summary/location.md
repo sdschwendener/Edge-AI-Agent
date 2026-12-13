@@ -1,0 +1,1 @@
+The collection bay is Blue Dock 7.

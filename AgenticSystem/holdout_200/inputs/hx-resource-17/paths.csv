@@ -1,0 +1,8 @@
+path,status
+archive/a.txt,ok
+archives/b.txt,ok
+archive/z/c,ok
+archive/a.txt,ok
+Archive/d,ok
+archive/z/C,ok
+archive/f,hold

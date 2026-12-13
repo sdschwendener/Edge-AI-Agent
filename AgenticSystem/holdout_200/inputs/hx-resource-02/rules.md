@@ -1,0 +1,1 @@
+Class G2 requires signatures from the current custodian and the receiving registrar. The courier cannot sign for either role.

@@ -1,0 +1,1 @@
+The blue shift bills only overlap with [100,140), counting each minute once across all its intervals. Other shifts never contribute.

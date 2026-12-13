@@ -1,0 +1,1 @@
+Passage S: for this demonstration, weekday access only. The weekend exception applies to passage T.

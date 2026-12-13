@@ -1,0 +1,1 @@
+Union the two ledgers by key. Higher revision wins. At equal revision, the field ledger wins over the desk ledger.

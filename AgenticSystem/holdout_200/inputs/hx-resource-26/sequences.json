@@ -1,0 +1,1 @@
+[{"lane": "Q", "slot": 1, "status": "done"}, {"lane": "Q", "slot": 1, "status": "done"}, {"lane": "Q", "slot": 2, "status": "wait"}, {"lane": "R", "slot": 1, "status": "done"}, {"lane": "Q", "slot": 3, "status": "done"}, {"lane": "R", "slot": 1, "status": "done"}, {"lane": "R", "slot": 2, "status": "done"}]

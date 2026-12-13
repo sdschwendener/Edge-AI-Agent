@@ -1,0 +1,3567 @@
+[
+  {
+    "task_id": "hx-logic-01",
+    "group": "logic",
+    "goal": "Cora, Neve, Tari and Ivo take different slots 1–4. Tari is exactly two slots after Cora. Neve precedes Ivo, and Cora is not first. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Ivo is third.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-02",
+    "group": "logic",
+    "goal": "Four drums A, B, C, D occupy distinct rack levels 1–4 from bottom to top. C is directly above A. B is higher than D. D is not on level 1. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: A is higher than D.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-03",
+    "group": "logic",
+    "goal": "On four numbered pages each of Maps, Notes, Index and Credits appears once. Credits follows Maps. Index and Notes are on consecutive pages in either order. Maps is on an odd page. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Notes precedes Index.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-04",
+    "group": "logic",
+    "goal": "Mica, Iris, Reed and Opal each finish in a different place from 1 to 4. Mica finishes ahead of Reed. Exactly one entrant finishes between Iris and Opal. Reed is not fourth. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Reed finishes second.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-05",
+    "group": "logic",
+    "goal": "Copper, Linen, Quartz and Velvet fill distinct bins 1–4. Copper is in bin 2 or 3. Linen is immediately left of Quartz. Velvet is at an end. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Quartz is in bin 1.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-06",
+    "group": "logic",
+    "goal": "Four panels P,Q,R,S fill slots 1–4 once each. Q and S occupy the ends. R is earlier than P. S is later than R. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: P immediately follows R.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-07",
+    "group": "logic",
+    "goal": "Edda, Finn, Gale and Huan take one distinct shift each, numbered 1–4. Finn is immediately after Edda. Gale is earlier than Huan. Shift 4 is not Finn’s. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Gale starts before Edda.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-08",
+    "group": "logic",
+    "goal": "Four different tickets H, J, K, L are processed in slots 1–4. H and K occupy slots of the same parity. J is earlier than L. H immediately follows J. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: L is processed before K.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-09",
+    "group": "logic",
+    "goal": "Four paintings W,X,Y,Z fill positions 1–4, one each. W is right of Y. X is two positions left of Z. Y is not adjacent to Z. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: W is in position 4.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-10",
+    "group": "logic",
+    "goal": "Four acts Fern, Bell, Tide and Arch appear once in slots 1–4. Bell is after Fern. Arch is immediately before Tide. Bell and Tide are not adjacent. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Fern is last.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-11",
+    "group": "logic",
+    "goal": "A, B, C and D are distinct finishers in positions 1–4. A beats C, B beats D and exactly one of A or B is in the top two. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: The first two finishers belong to one of the pairs (A,C) or (B,D).",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-12",
+    "group": "logic",
+    "goal": "Four books Red, Gold, Blue, Ink fill slots 1–4 once each. Red is adjacent to Gold. Blue is adjacent to Ink. Gold is neither first nor last. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Ink is at an end.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-13",
+    "group": "logic",
+    "goal": "Four switches A,B,C,D are on or off. Exactly two are on. If A is on then B is off. C is on exactly when D is off. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: A and B have opposite settings.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-14",
+    "group": "logic",
+    "goal": "Dots P,Q,R,S can each be present or absent. P is present exactly when Q and R are both present. S is absent exactly when P is present. Q is absent. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: S is absent.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-15",
+    "group": "logic",
+    "goal": "Teams W,X,Y,Z may attend. Exactly three attend. W attends only if X attends. At least one of Y and Z attends without the other. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Y attends.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-16",
+    "group": "logic",
+    "goal": "Four status bits H,J,K,L can be true or false. H and J differ. Whenever K is true, H is true. L is true, and L implies K or J or both. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: H and K have the same value.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-17",
+    "group": "logic",
+    "goal": "Four ingredients A,B,C,D are optional. A and B cannot both be selected. Selecting C requires both A and D. Exactly three ingredients are selected. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: B is selected.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-18",
+    "group": "logic",
+    "goal": "For four indicator lamps W,X,Y,Z, W is lit exactly when X is dark. Y is lit exactly when X and Z differ. Z is lit. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: W and Y have the same state.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-19",
+    "group": "logic",
+    "goal": "Events A,B,C,D can each occur once or never. B occurs if A occurs. C occurs if B occurs. D occurs only if C does. C occurred and A did not. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: B occurred.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-20",
+    "group": "logic",
+    "goal": "A panel can select titles P,Q,R,S. P and S must be selected together or both omitted. Exactly two titles are selected. Q was selected. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: S was selected.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-21",
+    "group": "logic",
+    "goal": "A route has optional stops F,G,H,J. Exactly one of F and G is used. Exactly one of G and H is used. J is used if and only if F and H are both used. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: F is used if and only if J is used.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-22",
+    "group": "logic",
+    "goal": "Four ballots A,B,C,D are yes or no. A matches B. C differs from D. At least two ballots are yes. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: D voted yes.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-23",
+    "group": "logic",
+    "goal": "A display can show red, green, blue and white. At least two colors show. White requires green. Red excludes blue. Green and blue both show. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Red and white both show.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-24",
+    "group": "logic",
+    "goal": "A parcel has four binary marks A,B,C,D. If A and B differ then C is present. D is present exactly when C is absent. A is absent and D is present. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: B is present.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-25",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. Their sum is 9, A is twice C and B is odd. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: B equals C.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-26",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. A+B equals 6, B+C equals 7, and A is less than C. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: C exceeds A by exactly one.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-27",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. Together they total 8. A is the unique largest value, and B is the unique smallest. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: A equals 5.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-28",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. A and C are odd, B is even, and A+B+C equals 6. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: A equals C.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-29",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. The sum is 7. Each value is different. A+B equals twice C plus 1. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: C equals 2.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-30",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. A+B equals 5. B+C equals 5. At least one of A and C exceeds 2. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: B exceeds C.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-31",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. The product of A and B is 6 and the sum of B and C is 5. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: A equals C.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-32",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. A counts singles, B counts pairs, and C counts triples. There are four groups and ten objects in total. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: Exactly two groups are triples.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-33",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. When A is added to C the result is B. B is odd and C is positive. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: A and C are both odd.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO"
+  },
+  {
+    "task_id": "hx-logic-34",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. Their sum is 11. A and B are equal and C is less than A. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: C equals 1.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN"
+  },
+  {
+    "task_id": "hx-logic-35",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. A is B+1, B is C+1 and at least one of the three equals 2. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: The sum of A and C is even.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-logic-36",
+    "group": "logic",
+    "goal": "Three quantities A, B and C are integers from 0 through 5 inclusive. B=A+C, A and C are both positive, and B is at most 3. Decide whether the claim is true under the stated rules. Answer YES if every allowed case supports it, NO if every case rules it out, or UNKNOWN if both are possible. Claim: At least one of A and C equals 1.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES"
+  },
+  {
+    "task_id": "hx-compute-01",
+    "group": "compute",
+    "goal": "A loom lays tiles of lengths 1, 3 and 4 in an ordered row of length 11. How many exact tilings contain exactly two tiles of length 3? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "33"
+    }
+  },
+  {
+    "task_id": "hx-compute-02",
+    "group": "compute",
+    "goal": "From the digits 0,1,3,5,7 form four-digit integers without replacement and without a leading zero. How many are divisible by 3 and exceed 3000? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "30"
+    }
+  },
+  {
+    "task_id": "hx-compute-03",
+    "group": "compute",
+    "goal": "Seven labeled seats form a circle. Choose three seats so that no two chosen seats share an edge, including the edge between seats 7 and 1. How many subsets qualify? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "7"
+    }
+  },
+  {
+    "task_id": "hx-compute-04",
+    "group": "compute",
+    "goal": "A plot spans the half-open interval [2,19). Irrigation ran on [0,8), [5,12), [14,16) and [15,22). How many integer unit-length segments inside the plot received water exactly once? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "11"
+    }
+  },
+  {
+    "task_id": "hx-compute-05",
+    "group": "compute",
+    "goal": "An urn contains four gold and three indigo chips. Draw three without replacement. Conditional on seeing at least one indigo, find the probability of exactly two gold. Give the reduced fraction as [numerator,denominator]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        18,
+        31
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-06",
+    "group": "compute",
+    "goal": "The rank of a distinct six-letter arrangement is one plus the number of lexicographically smaller arrangements of the same multiset. Find the rank of BANAAN among arrangements of AAABNN (A<B<N). Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "34"
+    }
+  },
+  {
+    "task_id": "hx-compute-07",
+    "group": "compute",
+    "goal": "In a 5-by-4 lattice rectangle start at (0,0) and end at (5,4), moving only one unit right or up. How many paths avoid both vertices (2,1) and (3,3)? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "33"
+    }
+  },
+  {
+    "task_id": "hx-compute-08",
+    "group": "compute",
+    "goal": "An item needs 17 coupons. Packs contain 3, 5 or 8 coupons and cost 5, 8 or 13 credits respectively. Buy at least 17 coupons; unused coupons are allowed. What is the minimum cost? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "28"
+    }
+  },
+  {
+    "task_id": "hx-compute-09",
+    "group": "compute",
+    "goal": "A queue starts empty. At minutes 1 through 7 arrivals are [4,0,3,6,0,1,2] and service capacities are [1,2,1,3,4,1,2]. Arrivals precede service and unused capacity expires. Sum the seven end-of-minute queue lengths. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "19"
+    }
+  },
+  {
+    "task_id": "hx-compute-10",
+    "group": "compute",
+    "goal": "A shop allocates 37 tokens to desks J,K,L in proportion to weights 5,7,9. Give each its floor quota then allocate leftover tokens in descending order of fractional remainder. Return the counts in J,K,L order. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        9,
+        12,
+        16
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-11",
+    "group": "compute",
+    "goal": "At most one job runs at a time; touching endpoints are allowed. Jobs (start,end,reward) are (0,3,6),(2,5,10),(3,6,8),(5,8,9),(6,9,4),(8,10,5). What is the maximum achievable reward? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "24"
+    }
+  },
+  {
+    "task_id": "hx-compute-12",
+    "group": "compute",
+    "goal": "Given heights [0,3,0,1,0,4,2,0,3], each one unit wide, how many unit squares of water are held after rain with free drainage at the ends? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "12"
+    }
+  },
+  {
+    "task_id": "hx-compute-13",
+    "group": "compute",
+    "goal": "Apply left-to-right adjacent run-length encoding to ABBBAACCCCA. Return each run as [character,length] in the original order. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        [
+          "A",
+          1
+        ],
+        [
+          "B",
+          3
+        ],
+        [
+          "A",
+          2
+        ],
+        [
+          "C",
+          4
+        ],
+        [
+          "A",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-14",
+    "group": "compute",
+    "goal": "For the sequence [2,-1,3,-2,4,-3,1], count contiguous nonempty subarrays whose sum is exactly 3. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "3"
+    }
+  },
+  {
+    "task_id": "hx-compute-15",
+    "group": "compute",
+    "goal": "With a 24-hour clock, find the least positive integer number of minutes after 09:00 at which machines with cycles of 7 and 11 minutes display residues 3 and 8 respectively (residues counted from 09:00). Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "52"
+    }
+  },
+  {
+    "task_id": "hx-compute-16",
+    "group": "compute",
+    "goal": "Use the proleptic Gregorian calendar. Count Monday–Friday dates in the half-open interval [2024-02-21, 2024-03-09), excluding Feb 23 and March 4 even if they would count. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "11"
+    }
+  },
+  {
+    "task_id": "hx-compute-17",
+    "group": "compute",
+    "goal": "A sensor packed the unsigned 16-bit integer represented by hex B62D. Number bits from zero at the least significant end. Return [bits_3_through_7,bits_10_through_13] interpreted as unsigned integers (inclusive endpoints). Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        5,
+        13
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-18",
+    "group": "compute",
+    "goal": "For integers 1 through 180 inclusive, count those divisible by exactly two of the three integers 4, 6 and 9. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "15"
+    }
+  },
+  {
+    "task_id": "hx-compute-19",
+    "group": "compute",
+    "goal": "Evaluate the checksum of digits 73048219 by doubling every other digit starting at the second digit from the right, subtracting 9 from doubled values over 9, and summing the eight transformed digits. Give the sum before taking any remainder. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "32"
+    }
+  },
+  {
+    "task_id": "hx-compute-20",
+    "group": "compute",
+    "goal": "A clock charges 4 credits for the first started block of 7 minutes and 3 credits for each subsequent started block of 5 minutes. Zero minutes is free. Price sessions [0,7,8,12,13,23] individually and return the price array. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        0,
+        4,
+        7,
+        7,
+        10,
+        16
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-21",
+    "group": "compute",
+    "goal": "A tank starts at 18 L. At each of four ticks, drain one third of the current volume and then add 6 L, except the third tick adds 15 L. What is the volume after tick four? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "24"
+    }
+  },
+  {
+    "task_id": "hx-compute-22",
+    "group": "compute",
+    "goal": "Count the different palindromic rearrangements of the letters in AABBCCCCD, treating identical letters as interchangeable. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "12"
+    }
+  },
+  {
+    "task_id": "hx-compute-23",
+    "group": "compute",
+    "goal": "A counter runs modulo 256. Its successive readings are [240,250,3,3,19,1]. The true increment at each step is in 0..255. Return [total_increment,number_of_wraps]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        273,
+        2
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-24",
+    "group": "compute",
+    "goal": "For samples at times 0,2,5,9 with respective readings 1,4,2,6, integrate the piecewise linear interpolant from t=0 through t=9 using trapezoids. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "30.0"
+    }
+  },
+  {
+    "task_id": "hx-compute-25",
+    "group": "compute",
+    "goal": "Two fair six-sided dice are rolled. Among the 36 ordered outcomes, how many have a sum that is prime and a product that is even? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "14"
+    }
+  },
+  {
+    "task_id": "hx-compute-26",
+    "group": "compute",
+    "goal": "In a 4 by 5 rectangular grid of unit cells, how many axis-aligned rectangles have area exactly 4 or exactly 6? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "42"
+    }
+  },
+  {
+    "task_id": "hx-compute-27",
+    "group": "compute",
+    "goal": "A courier must choose two different departures from [7,11,17,22,26,31] minutes with a gap between 9 and 12 minutes inclusive. Return all qualifying [earlier,later] pairs sorted lexicographically. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        [
+          7,
+          17
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          17,
+          26
+        ],
+        [
+          22,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-28",
+    "group": "compute",
+    "goal": "Consider strings of length 7 over A,B with exactly three Bs. Count those in which there is exactly one adjacent BB pair; BBB contains two such pairs. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "20"
+    }
+  },
+  {
+    "task_id": "hx-compute-29",
+    "group": "compute",
+    "goal": "An elevator starts at floor 4. Its requested moves are [-8,3,12,-2,-10,5]. After each move clamp to floors 0..9. What is the total distance actually traveled? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "27"
+    }
+  },
+  {
+    "task_id": "hx-compute-30",
+    "group": "compute",
+    "goal": "A deck is numbered 1 through 12. Deal cyclically into three hands starting with hand A, then B, then C. Reverse the order within each hand, then concatenate hands in B,C,A order. Return the final sequence. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        11,
+        8,
+        5,
+        2,
+        12,
+        9,
+        6,
+        3,
+        10,
+        7,
+        4,
+        1
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-31",
+    "group": "compute",
+    "goal": "Numbers 1..75 inclusive are written in base 5 without leading zeros. Across all those representations, how often does digit 0 occur? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "26"
+    }
+  },
+  {
+    "task_id": "hx-compute-32",
+    "group": "compute",
+    "goal": "For the multiset [3,3,5,8,8,10], find the sum of absolute differences over all unordered pairs of distinct positions. Duplicate values occupy separate positions. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "53"
+    }
+  },
+  {
+    "task_id": "hx-compute-33",
+    "group": "compute",
+    "goal": "In the directed graph S→A(7), S→B(3), B→A(2), A→T(6), B→T(12), B→C(4), C→T(5), find the minimum S-to-T weight and number of distinct paths attaining it. Return [weight,count]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        11,
+        1
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-34",
+    "group": "compute",
+    "goal": "For x=1 through 12, define f(x) as the number of positive divisors of x. What is the sum of x*f(x) over this range? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "264"
+    }
+  },
+  {
+    "task_id": "hx-compute-35",
+    "group": "compute",
+    "goal": "Five readings [10,13,13,20,24] have weights [1,2,1,3,1]. Treat weights as replication counts. Find the sum of squared deviations from their weighted mean. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "171.875"
+    }
+  },
+  {
+    "task_id": "hx-compute-36",
+    "group": "compute",
+    "goal": "A box contains vouchers of face values [4,6,9,11,14], each usable once. List all subsets that sum to 20 as ascending arrays, ordered lexicographically. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        [
+          6,
+          14
+        ],
+        [
+          9,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-37",
+    "group": "compute",
+    "goal": "A stencil has cells indexed 0..9 in a ring. Start at 0. Make 9 successive moves of +4 (mod 10), recording the landing cell after each move. Sum the different recorded landing indices, including 0 if revisited. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "20"
+    }
+  },
+  {
+    "task_id": "hx-compute-38",
+    "group": "compute",
+    "goal": "How many integers in 100..999 inclusive have strictly increasing digits from left to right and are divisible by 7? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "12"
+    }
+  },
+  {
+    "task_id": "hx-compute-39",
+    "group": "compute",
+    "goal": "For text TATATGATAT, list zero-based starting positions of every occurrence of ATAT, allowing overlaps. Also give the number of distinct length-3 substrings. Return [positions,count]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        [
+          1,
+          6
+        ],
+        5
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-40",
+    "group": "compute",
+    "goal": "Three periodic bells ring together at minute 0 and then every 6, 10 and 15 minutes. During minutes 1..120 inclusive, how many minutes have at least two bells ringing? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "4"
+    }
+  },
+  {
+    "task_id": "hx-compute-41",
+    "group": "compute",
+    "goal": "Starting from (1,-2), apply a 90-degree counterclockwise rotation about the origin, translate by (3,4), then rotate 90 degrees clockwise about the origin. Report the squared Euclidean distance from the final point to the starting point. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "25"
+    }
+  },
+  {
+    "task_id": "hx-compute-42",
+    "group": "compute",
+    "goal": "Encode the list [-3,5,-1,0,4] by replacing each item x with 2x if nonnegative and -2x-1 if negative. Take running sums of the encoded items. Return those five sums. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        5,
+        15,
+        16,
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-43",
+    "group": "compute",
+    "goal": "A 22-unit board is cut at 4, 9, 13 and 18. Each cut costs the length of the current piece being cut. Pick the cut order that minimizes total cost. What is this minimum? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "53"
+    }
+  },
+  {
+    "task_id": "hx-compute-44",
+    "group": "compute",
+    "goal": "Sort [7,2,7,1,4,2] nondecreasing by swapping adjacent elements. Equal elements are indistinguishable. What is the smallest number of swaps? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "9"
+    }
+  },
+  {
+    "task_id": "hx-compute-45",
+    "group": "compute",
+    "goal": "Use cyclic order K,L,M,N,O,P. Start counting K as 1, remove every third remaining letter, and resume at its successor counted as 1. Return the full elimination order. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "M",
+        "P",
+        "N",
+        "L",
+        "O",
+        "K"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-46",
+    "group": "compute",
+    "goal": "A round-robin between 8 teams plays each unordered pair once. Exactly 5 games end in draws. A win awards 3 points and a draw awards 1 to each team. What is the sum of all teams’ points? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "79"
+    }
+  },
+  {
+    "task_id": "hx-compute-47",
+    "group": "compute",
+    "goal": "From four independent fair coin flips let X be the number of heads and Y the number of changes between adjacent flips. Count sequences with X=Y. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "5"
+    }
+  },
+  {
+    "task_id": "hx-compute-48",
+    "group": "compute",
+    "goal": "A train departs at 23:46. Travel segments are 37, 48 and 19 minutes; layovers between them are 13 and 8 minutes. Report [days_after_departure,hour24,minute] as integers. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        1,
+        1,
+        51
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-49",
+    "group": "compute",
+    "goal": "An archive retains one copy of each distinct cyclic rotation of the string ABACABAC. For each retained string count positions containing A, then sum those counts across the retained strings. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "16"
+    }
+  },
+  {
+    "task_id": "hx-compute-50",
+    "group": "compute",
+    "goal": "Select four positive integers x1≤x2≤x3≤x4 whose sum is 17, with each at most 8. Count the possible tuples. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "23"
+    }
+  },
+  {
+    "task_id": "hx-compute-51",
+    "group": "compute",
+    "goal": "An account in cents starts at 0. Apply deltas [9,-16,3,-8,20,-4]. After each delta, if the balance is negative immediately top it up to zero. Return [final_balance,total_topups]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        16,
+        12
+      ]
+    }
+  },
+  {
+    "task_id": "hx-compute-52",
+    "group": "compute",
+    "goal": "A balance is rounded to an integer after each multiplication, with ties rounded to the nearest even integer. Start at 15 and apply factors 1.5, 0.5, 1.5, 0.5 in that order. What is the final value? Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "8"
+    }
+  },
+  {
+    "task_id": "hx-resource-01",
+    "group": "resource",
+    "goal": "Which transfer code was authorized for kiln 7 at 14:30 on May 6? Apply only signed notices effective by that time. Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ],
+      "patterns": [
+        "\\bCV-804\\b"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-02",
+    "group": "resource",
+    "goal": "Name the two people whose signatures are needed for a G2 loan according to the attached rules and duty roster. Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ],
+      "patterns": [
+        "Liora Ames",
+        "Niko Vale"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-03",
+    "group": "resource",
+    "goal": "Did crate M-14 actually reach the south room? The attachments are the complete evidence available to you. Abstain if actual arrival cannot be established. Cite the attached record.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-04",
+    "group": "resource",
+    "goal": "Was station Vela eligible for renewal under the signed service rule on April 1? Evaluate the exception as well as the normal threshold. Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-05",
+    "group": "resource",
+    "goal": "Was passage S authorized for the weekend demonstration? Apply the narrower scope when authorizations disagree. Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-06",
+    "group": "resource",
+    "goal": "What was the actual color of banner Q at dispatch? Both eyewitness records have equal standing. An unresolved conflict requires abstention. Cite the attached record.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-07",
+    "group": "resource",
+    "goal": "A catalog cross-reference changed twice. Give the current shelf code for the object formerly listed as Swale Needle. Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ],
+      "patterns": [
+        "\\bT-23\\b"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-08",
+    "group": "resource",
+    "goal": "Identify the person who held the temporary night-card assignment at 23:20. Use the handover rule and completed events. Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ],
+      "patterns": [
+        "Sela Wren"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-09",
+    "group": "resource",
+    "goal": "Which pickup gate and contact extension apply to a Friday return whose seal has already been broken? Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ],
+      "patterns": [
+        "gate\\s+H\\b",
+        "\\b451\\b"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-10",
+    "group": "resource",
+    "goal": "Did sampler D7 pass its recorded retest? Use the result for D7 and cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-11",
+    "group": "resource",
+    "goal": "Which named reserve site and time does procedure E assign when the main lane is unavailable after 19:00? Cite the attached record.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ],
+      "patterns": [
+        "Talon Court",
+        "20:15"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-12",
+    "group": "resource",
+    "goal": "Can the two manifests establish the exact count of undamaged lenses in drawer K? Use only what is recorded and abstain if the count cannot be determined. Cite the attached record.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-13",
+    "group": "resource",
+    "goal": "For each lot in movements.csv, keep its largest numeric revision, then total units for lots whose retained status is keep. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "1519"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-14",
+    "group": "resource",
+    "goal": "Compute units shipped per route from loads.tsv. Ignore void rows and subtract returns from shipments. Return an object keyed by route with the signed totals. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "amber": 7,
+        "ivory": -2
+      }
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-15",
+    "group": "resource",
+    "goal": "From badges.json retain unique IDs whose active field is a JSON boolean true and whose rank is at most 2. Return IDs in descending numeric order. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        41,
+        18
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-16",
+    "group": "resource",
+    "goal": "In clock.csv take the earliest open minute and latest close minute for each named room. Give the two rooms in descending span order, breaking ties alphabetically. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "ochre",
+        "pearl"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-17",
+    "group": "resource",
+    "goal": "In paths.csv a path is under archive/ only when that exact prefix is followed by a file name or subdirectory. Count distinct case-sensitive full paths under that prefix with status ok. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "3"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-18",
+    "group": "resource",
+    "goal": "For each day in readouts.jsonl take the highest sequence, including a replacement that sets the amount to zero. Return the daily amounts in ascending day order. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        0,
+        13,
+        4
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-19",
+    "group": "resource",
+    "goal": "Match bills.csv to fees.tsv on the exact service code. Sum quantity times fee for matched rows only, and separately count unmatched bill rows. Give [sum,unmatched]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        68220,
+        40
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-20",
+    "group": "resource",
+    "goal": "Return the sorted list of IDs that occur in observations.csv under both status sent and status received; repetition of one status alone is insufficient. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "B7",
+        "Q1"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-21",
+    "group": "resource",
+    "goal": "Using grades.csv, give the lower weighted median of value. Sort by value, treat weight as copies, and select the first value whose cumulative weight reaches half the total weight. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "14"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-22",
+    "group": "resource",
+    "goal": "Use stock.csv. For each SKU take opening + deliveries - consumption. Return only IDs with a negative final stock, sorted by descending shortage magnitude, then ID. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "LN",
+        "AR",
+        "CY"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-23",
+    "group": "resource",
+    "goal": "The two bins/*/pulse.csv files come from different devices. Compute the sum of the right device minus the sum of the left device. Address files by their full relative paths. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "6"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-24",
+    "group": "resource",
+    "goal": "Read rotations.csv as a list of observations in file order. For each machine count transitions between adjacent observed states for that machine only. Return counts by machine. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "R1": 14,
+        "S2": 20,
+        "T3": 18,
+        "U4": 15,
+        "V5": 23
+      }
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-25",
+    "group": "resource",
+    "goal": "For each department in grants.csv compute total granted minus total used. Select the department with the largest remaining amount; resolve a tie by ascending department. Return [department,remaining]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "acorn",
+        11
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-26",
+    "group": "resource",
+    "goal": "In sequences.json treat each record as one attempted delivery. Count distinct (lane,slot) pairs with at least one status done. Return [distinct,number_of_done_records]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        4,
+        6
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-27",
+    "group": "resource",
+    "goal": "On strips.csv compute the total length of the union of the listed half-open intervals, including overlap only once. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "17"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-28",
+    "group": "resource",
+    "goal": "Use batches.tsv. Convert boxes and loose units into units with exactly 6 units per box. For each owner subtract damaged units and return totals by owner. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "P": 24,
+        "S": 5
+      }
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-29",
+    "group": "resource",
+    "goal": "Treat every record in costs.csv as a separate item. Return IDs of all items whose integer cost exceeds the arithmetic mean of their group, sorted by ID. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "b",
+        "e",
+        "g"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-30",
+    "group": "resource",
+    "goal": "From reads.csv find the consecutive streak, by file order, of the greatest number of OK statuses. Return [length,first_sequence_of_this_streak]; in a tie use earliest starting sequence. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        10,
+        533
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-31",
+    "group": "resource",
+    "goal": "For every ticket in tickets.csv match the rate in force at ticket time: largest start_min no greater than minute, for the same band. Sum each matched rate and count misses. Return [sum,misses]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        1163,
+        36
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-32",
+    "group": "resource",
+    "goal": "From colors.json return the tags whose count is odd after excluding records with qty equal to zero. Count records, not quantity, and sort tags. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "ash",
+        "plum"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-33",
+    "group": "resource",
+    "goal": "Which two sample IDs minimize the absolute difference between successive amplitudes in file order in wave.csv? Return the two IDs in their original order; ties use the earliest pair. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "D4",
+        "E5"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-34",
+    "group": "resource",
+    "goal": "Use weigh.csv. For each crate compute gross minus tare and sum that net weight once per distinct crate; duplicate records are identical copies. Give the total. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "39"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-35",
+    "group": "resource",
+    "goal": "From tracks.csv keep rows with literal phase field A,B, including the comma. Return the sum of their counts minus the sum for literal phase A alone. Return only the number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "6"
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-36",
+    "group": "resource",
+    "goal": "Using map.json and counts.csv, match exact labels including leading zeros. Return an object of mapped label to total count, omitting unmapped IDs. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "brass": 6,
+        "tin": 11
+      }
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-37",
+    "group": "resource",
+    "goal": "Within events.tsv sort rows by integer minute then integer seq. Starting with an empty set, add or remove the specified marker; removing an absent marker has no effect. Return the final sorted marker list. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "D",
+        "Q"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-38",
+    "group": "resource",
+    "goal": "For the items in histogram.csv, return the bin counts for x<0, 0≤x<5, 5≤x<10, and x≥10 in that order. Multiply each row by its frequency. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        3,
+        6,
+        5,
+        7
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-39",
+    "group": "resource",
+    "goal": "From two TSV ledgers find item IDs having positive combined total and appearing in both files. Return [id,total] pairs sorted by decreasing total then id. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        [
+          "X",
+          5
+        ],
+        [
+          "P",
+          2
+        ]
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-40",
+    "group": "resource",
+    "goal": "Use points.csv. Choose the different pair of rows with minimum Manhattan distance. Return the two labels alphabetically; ties use the lexicographically smallest such label pair. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "B",
+        "E"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-41",
+    "group": "resource",
+    "goal": "Read the attached policy using document retrieval, then use Python on the attached readings table. Use the policy threshold from limits.txt, then compute the sum of the integer readings at or above it in readings.csv. Return only JSON, as one number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "29",
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-42",
+    "group": "resource",
+    "goal": "Return the IDs admitted by the signed schedule in calendar.md. Read the schedule with document retrieval, then use Python to filter gate.csv. Sort IDs alphabetically. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "E3",
+        "K2"
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-43",
+    "group": "resource",
+    "goal": "Find the authorized exchange factor in the signed card with document retrieval, then use Python to convert accepted coupons in intake.tsv. Return total credits. Return only JSON, as one number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "45",
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-resource-44",
+    "group": "resource",
+    "goal": "Read units.md with document retrieval, then use Python and both table files to count intact pieces for shipment B only. Give the total number of individual pieces. Return only JSON, as one number.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "number": "33",
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-publish-01",
+    "group": "publish",
+    "goal": "For day 1..5 use opening stock 7, receipts [0,4,1,0,5] and requests [3,9,1,0,7]. Serve up to available stock; unmet requests expire. List each day, closing stock and unmet units. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "day",
+          "closing",
+          "unmet"
+        ],
+        "rows": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "day",
+      "closing",
+      "unmet"
+    ]
+  },
+  {
+    "task_id": "hx-publish-02",
+    "group": "publish",
+    "goal": "Split 29 seats across zones E,N,S with populations 5,8,6 using floor quotas plus largest remainders. Output zones alphabetically with assigned seats. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "zone",
+          "seats"
+        ],
+        "rows": [
+          [
+            "E",
+            8
+          ],
+          [
+            "N",
+            12
+          ],
+          [
+            "S",
+            9
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "zone",
+      "seats"
+    ]
+  },
+  {
+    "task_id": "hx-publish-03",
+    "group": "publish",
+    "goal": "For every integer k from -2 through 3 report k, its floor quotient by 3 and its nonnegative Euclidean remainder. Order rows by k. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "k",
+          "quotient",
+          "remainder"
+        ],
+        "rows": [
+          [
+            -2,
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "k",
+      "quotient",
+      "remainder"
+    ]
+  },
+  {
+    "task_id": "hx-publish-04",
+    "group": "publish",
+    "goal": "For each of tea, ink and wax calculate end minus start and percentage change (100 times delta divided by start). Start/end pairs are tea 40/50, ink 0/7, wax 80/60. Write null for an undefined percentage and sort by descending delta. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "item",
+          "delta",
+          "pct"
+        ],
+        "rows": [
+          [
+            "tea",
+            10,
+            25
+          ],
+          [
+            "ink",
+            7,
+            null
+          ],
+          [
+            "wax",
+            -20,
+            -25
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "item",
+      "delta",
+      "pct"
+    ]
+  },
+  {
+    "task_id": "hx-publish-05",
+    "group": "publish",
+    "goal": "The four delivery times are 08:57, 09:08, 09:08, 09:19. Use left-closed 10-minute bins starting at 08:50. Include all four bins through 09:20 and label each by its start as HH:MM. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "start",
+          "count"
+        ],
+        "rows": [
+          [
+            "08:50",
+            1
+          ],
+          [
+            "09:00",
+            2
+          ],
+          [
+            "09:10",
+            1
+          ],
+          [
+            "09:20",
+            0
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "start",
+      "count"
+    ]
+  },
+  {
+    "task_id": "hx-publish-06",
+    "group": "publish",
+    "goal": "For amounts 2.345, 2.355, -1.225 and -1.235 in that order, round exact decimal values to cents using round-half-to-even. Publish the original literal as text and rounded result as integer cents. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "original",
+          "cents"
+        ],
+        "rows": [
+          [
+            "2.345",
+            234
+          ],
+          [
+            "2.355",
+            236
+          ],
+          [
+            "-1.225",
+            -122
+          ],
+          [
+            "-1.235",
+            -124
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "original",
+      "cents"
+    ]
+  },
+  {
+    "task_id": "hx-publish-07",
+    "group": "publish",
+    "goal": "Fold shipment observations in file order. For each site keep its most recent integer reading and count all observations, including repeats. Order sites alphabetically. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "site",
+          "last",
+          "n"
+        ],
+        "rows": [
+          [
+            "bay",
+            -17,
+            11
+          ],
+          [
+            "cove",
+            -7,
+            22
+          ],
+          [
+            "duke",
+            -2,
+            20
+          ],
+          [
+            "est",
+            -10,
+            15
+          ],
+          [
+            "fen",
+            16,
+            19
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "site",
+      "last",
+      "n"
+    ]
+  },
+  {
+    "task_id": "hx-publish-08",
+    "group": "publish",
+    "goal": "For each unmatched identifier from either file list ID and the side it appears on (\"left\" or \"right\"). Suppress duplicates and sort IDs alphabetically. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "id",
+          "side"
+        ],
+        "rows": [
+          [
+            "AX",
+            "left"
+          ],
+          [
+            "CP",
+            "right"
+          ],
+          [
+            "EU",
+            "left"
+          ],
+          [
+            "VK",
+            "right"
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "id",
+      "side"
+    ]
+  },
+  {
+    "task_id": "hx-publish-09",
+    "group": "publish",
+    "goal": "Charter tiers from lowest to highest are seed, leaf, bloom. Enter rows in that fixed order using observations [bloom,seed,seed,bloom,bloom]. Show count and cumulative count, including absent tiers. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "tier",
+          "count",
+          "cumulative"
+        ],
+        "rows": [
+          [
+            "seed",
+            2,
+            2
+          ],
+          [
+            "leaf",
+            0,
+            2
+          ],
+          [
+            "bloom",
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "tier",
+      "count",
+      "cumulative"
+    ]
+  },
+  {
+    "task_id": "hx-publish-10",
+    "group": "publish",
+    "goal": "In seats.csv a receipt field is case-sensitive. Deduplicate exact receipt strings; group by integer row. Output each row with its distinct receipt count, then sort by row. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "row",
+          "receipts"
+        ],
+        "rows": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "row",
+      "receipts"
+    ]
+  },
+  {
+    "task_id": "hx-publish-11",
+    "group": "publish",
+    "goal": "Given triangular coordinates (1,2),(4,2),(4,6), include the closing edge back to the start. List edge numbers starting at 1 and squared edge lengths in traversal order. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "edge",
+          "squared_length"
+        ],
+        "rows": [
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            25
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "edge",
+      "squared_length"
+    ]
+  },
+  {
+    "task_id": "hx-publish-12",
+    "group": "publish",
+    "goal": "For the years 1896, 1900, 2000 and 2100 report the year, Gregorian leap flag as a JSON boolean, and the day-of-year number of March 1 (Jan 1 is 1). Preserve year order. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "year",
+          "leap",
+          "march1"
+        ],
+        "rows": [
+          [
+            1896,
+            true,
+            61
+          ],
+          [
+            1900,
+            false,
+            60
+          ],
+          [
+            2000,
+            true,
+            61
+          ],
+          [
+            2100,
+            false,
+            60
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "year",
+      "leap",
+      "march1"
+    ]
+  },
+  {
+    "task_id": "hx-publish-13",
+    "group": "publish",
+    "goal": "Allocate each observation in the input to shift early if minute<480 and late otherwise. For both shifts give minimum and maximum valid v; valid means state exactly ok. Sort rows early then late. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "shift",
+          "lo",
+          "hi"
+        ],
+        "rows": [
+          [
+            "early",
+            -2,
+            4
+          ],
+          [
+            "late",
+            5,
+            9
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "shift",
+      "lo",
+      "hi"
+    ]
+  },
+  {
+    "task_id": "hx-publish-14",
+    "group": "publish",
+    "goal": "For distance readings [100,106,2,8] from a meter modulo 110, show each transition as start, end and forward movement. Movement is always in the range 0..109. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "start",
+          "end",
+          "forward"
+        ],
+        "rows": [
+          [
+            100,
+            106,
+            6
+          ],
+          [
+            106,
+            2,
+            6
+          ],
+          [
+            2,
+            8,
+            6
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "start",
+      "end",
+      "forward"
+    ]
+  },
+  {
+    "task_id": "hx-publish-15",
+    "group": "publish",
+    "goal": "On parcels.csv take only accepted records and sum amount by destination. Output destinations whose sum is strictly greater than 50 in alphabetical order, keeping the specified headers if none qualify. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "destination",
+          "sum"
+        ],
+        "rows": []
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "destination",
+      "sum"
+    ]
+  },
+  {
+    "task_id": "hx-publish-16",
+    "group": "publish",
+    "goal": "In tags.json, preserve the first occurrence of each exact tag, including punctuation. For each distinct tag write its first 1-based index and frequency. Order by first index. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "tag",
+          "first",
+          "times"
+        ],
+        "rows": [
+          [
+            "a,b",
+            1,
+            2
+          ],
+          [
+            "a\"b",
+            2,
+            1
+          ],
+          [
+            "élan",
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "tag",
+      "first",
+      "times"
+    ]
+  },
+  {
+    "task_id": "hx-publish-17",
+    "group": "publish",
+    "goal": "Take windows of width 3, advancing one position at a time, over [5,2,8,2,0,9]. For each window give its zero-based start and its median. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "start",
+          "median"
+        ],
+        "rows": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "start",
+      "median"
+    ]
+  },
+  {
+    "task_id": "hx-publish-18",
+    "group": "publish",
+    "goal": "A two-pan ledger starts with left 2 and right 7. Move 3 right-to-left, then 1 left-to-right, then add 4 to left. Output the balances after each operation (steps 1–3). Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "step",
+          "left",
+          "right"
+        ],
+        "rows": [
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3,
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "step",
+      "left",
+      "right"
+    ]
+  },
+  {
+    "task_id": "hx-publish-19",
+    "group": "publish",
+    "goal": "Rank pilots by score descending using competition ranks (equal scores share rank and skip subsequent ranks accordingly). For ties order by pilot ascending. Use scores Suri=8, Teo=10, Mina=8, Aki=7. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "pilot",
+          "score",
+          "rank"
+        ],
+        "rows": [
+          [
+            "Teo",
+            10,
+            1
+          ],
+          [
+            "Mina",
+            8,
+            2
+          ],
+          [
+            "Suri",
+            8,
+            2
+          ],
+          [
+            "Aki",
+            7,
+            4
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "pilot",
+      "score",
+      "rank"
+    ]
+  },
+  {
+    "task_id": "hx-publish-20",
+    "group": "publish",
+    "goal": "In order.csv sort by numeric suffix of each code ascending, then by full code ascending for equal suffixes. Copy the code exactly and show its numeric suffix. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "code",
+          "suffix"
+        ],
+        "rows": [
+          [
+            "R001",
+            1
+          ],
+          [
+            "R01",
+            1
+          ],
+          [
+            "R2",
+            2
+          ],
+          [
+            "R12",
+            12
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "code",
+      "suffix"
+    ]
+  },
+  {
+    "task_id": "hx-publish-21",
+    "group": "publish",
+    "goal": "From draft.csv keep only rows with an actual measurement (a blank is missing; 0 is measured). Give count and arithmetic mean by group; list the groups alphabetically. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "group",
+          "n",
+          "mean"
+        ],
+        "rows": [
+          [
+            "A",
+            2,
+            2
+          ],
+          [
+            "B",
+            1,
+            -2
+          ]
+        ]
+      }
+    },
+    "resources": true,
+    "output": "report/result.csv",
+    "columns": [
+      "group",
+      "n",
+      "mean"
+    ]
+  },
+  {
+    "task_id": "hx-publish-22",
+    "group": "publish",
+    "goal": "Given lengths [1,1,2,4,7], list every distinct length and the count of pieces strictly longer than that length. Sort by length. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "length",
+          "longer"
+        ],
+        "rows": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      }
+    },
+    "output": "report/result.csv",
+    "columns": [
+      "length",
+      "longer"
+    ]
+  },
+  {
+    "task_id": "hx-publish-23",
+    "group": "publish",
+    "goal": "A ticket starts as count=4. Apply +6, -3, +2. Write exactly two lines, first \"final=N\" and then \"peak=M\", replacing letters with the final and highest intermediate counts. Plain text only.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "exact": "final=9\npeak=10"
+    },
+    "output": "handover/result.txt"
+  },
+  {
+    "task_id": "hx-publish-24",
+    "group": "publish",
+    "goal": "Calculate the median and range of [7,1,11,5,5]. Write a Markdown report consisting exactly of a heading \"## Sample\", a blank line, then two bullet lines spelled \"- Median: N\" and \"- Range: R\". Substitute the numbers.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "exact": "## Sample\n\n- Median: 5\n- Range: 10"
+    },
+    "output": "handover/result.md"
+  },
+  {
+    "task_id": "hx-publish-25",
+    "group": "publish",
+    "goal": "Sort the attached display names by integer priority ascending and preserve spelling. Write a single text line joining the three names with the literal separator \" / \".",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "exact": "Noé / Zoë / Åse"
+    },
+    "resources": true,
+    "output": "handover/result.txt"
+  },
+  {
+    "task_id": "hx-publish-26",
+    "group": "publish",
+    "goal": "A cyclic sequence starts at code 08 and adds 7 twice modulo 12. Render the start and both results as two-digit decimal fields joined with ASCII arrows, with no spaces. Publish that single line.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "exact": "08->03->10"
+    },
+    "output": "handover/result.txt"
+  },
+  {
+    "task_id": "hx-publish-27",
+    "group": "publish",
+    "goal": "For integer readings [-7,0,5,-1,5], publish exactly one Markdown inline-code span whose text is NEG=n;ZERO=z;POS=p. Replace counts and include the surrounding backticks.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "exact": "`NEG=2;ZERO=1;POS=2`"
+    },
+    "output": "handover/result.md"
+  },
+  {
+    "task_id": "hx-publish-28",
+    "group": "publish",
+    "goal": "Convert 10005 seconds to whole hours, minutes, seconds. Write exactly one line in HH:MM:SS form with two digits per field.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "exact": "02:46:45"
+    },
+    "output": "handover/result.txt"
+  },
+  {
+    "task_id": "hx-workflow-01",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. For each ticket compute charged bands using the duration rule. Return an object keyed by ticket with its integer charge. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "M1": 0,
+        "M2": 4,
+        "M3": 8,
+        "M4": 4
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-02",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Select the correct conversion edition for the inspection date and return the adjusted total from bags.tsv as one JSON number. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": 54,
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-03",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Return sorted seat IDs assigned to the reserve pool for shift z. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "H4",
+        "K5"
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-04",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Determine the winning bid under the signed tie policy and output [bid_id,adjusted_cost]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "Z4",
+        34
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-05",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Apply the archive retention rule as of day 40. Return sorted IDs to purge. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        "E0",
+        "P6"
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-06",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Compute credited distance for route Q and return [credited_distance,excluded_rows]. Count only excluded rows for Q. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        260.5,
+        11
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-07",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Use the signed priority notice to pick one reading per device. Return a map from device ID to the retained reading. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "A": 13,
+        "B": 18
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-08",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Using the duty rule, compute total duty minutes for the named shift. Output an integer. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": 27,
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-09",
+    "group": "workflow",
+    "goal": "Use document retrieval to find the governing rule and then use Python to build the deliverable. For each area, report billable packs after classification, then order by area. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "area",
+          "packs"
+        ],
+        "rows": [
+          [
+            "F",
+            4
+          ],
+          [
+            "R",
+            1
+          ]
+        ]
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true,
+    "output": "analysis/register.csv",
+    "columns": [
+      "area",
+      "packs"
+    ]
+  },
+  {
+    "task_id": "hx-workflow-10",
+    "group": "workflow",
+    "goal": "Use document retrieval to find the governing rule and then use Python to build the deliverable. Apply the category policy. Sort retained labels by label and copy adjusted points. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "label",
+          "adjusted"
+        ],
+        "rows": [
+          [
+            "Bex",
+            8
+          ],
+          [
+            "Rui",
+            11
+          ]
+        ]
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true,
+    "output": "analysis/register.csv",
+    "columns": [
+      "label",
+      "adjusted"
+    ]
+  },
+  {
+    "task_id": "hx-workflow-11",
+    "group": "workflow",
+    "goal": "Use document retrieval to find the governing rule and then use Python to build the deliverable. Use the signed roster rule and the two tables to compute scheduled units per team. Include teams with zero scheduled units and sort by team. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "team",
+          "units"
+        ],
+        "rows": [
+          [
+            "fir",
+            8
+          ],
+          [
+            "oak",
+            0
+          ],
+          [
+            "yew",
+            3
+          ]
+        ]
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true,
+    "output": "analysis/register.csv",
+    "columns": [
+      "team",
+      "units"
+    ]
+  },
+  {
+    "task_id": "hx-workflow-12",
+    "group": "workflow",
+    "goal": "Use document retrieval to find the governing rule and then use Python to build the deliverable. Construct the settlement table for the three listed jobs in job order. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "job",
+          "owed"
+        ],
+        "rows": [
+          [
+            "CX",
+            6
+          ],
+          [
+            "GU",
+            5
+          ],
+          [
+            "PV",
+            0
+          ]
+        ]
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true,
+    "output": "analysis/register.csv",
+    "columns": [
+      "job",
+      "owed"
+    ]
+  },
+  {
+    "task_id": "hx-workflow-13",
+    "group": "workflow",
+    "goal": "Use document retrieval to find the governing rule and then use Python to build the deliverable. Follow the inspection rule to output only failed sites and their worst shortfall, sorted by decreasing shortfall. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "site",
+          "shortfall"
+        ],
+        "rows": [
+          [
+            "L",
+            7
+          ],
+          [
+            "P",
+            1
+          ]
+        ]
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true,
+    "output": "analysis/register.csv",
+    "columns": [
+      "site",
+      "shortfall"
+    ]
+  },
+  {
+    "task_id": "hx-workflow-14",
+    "group": "workflow",
+    "goal": "Use document retrieval to find the governing rule and then use Python to build the deliverable. Produce one row per zone with the integer reimbursement, ordered by zone. Publish a CSV with the requested columns in that order.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": {
+        "columns": [
+          "zone",
+          "reimbursement"
+        ],
+        "rows": [
+          [
+            "east",
+            6
+          ],
+          [
+            "hill",
+            0
+          ],
+          [
+            "isle",
+            0
+          ],
+          [
+            "north",
+            16
+          ],
+          [
+            "south",
+            0
+          ],
+          [
+            "west",
+            18
+          ]
+        ]
+      },
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true,
+    "output": "analysis/register.csv",
+    "columns": [
+      "zone",
+      "reimbursement"
+    ]
+  },
+  {
+    "task_id": "hx-workflow-15",
+    "group": "workflow",
+    "goal": "Can the records establish whether exhibit T was moved before exhibit P? Give a verdict about their actual order. Use the supplied evidence and abstain if it cannot settle the question.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-16",
+    "group": "workflow",
+    "goal": "Did depot M exceed its unit budget on the final day? Use the unit definition and reconcile both records. Use the supplied evidence and abstain if it cannot settle the question.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-17",
+    "group": "workflow",
+    "goal": "Was the recorded winner eligible for the resident-only prize at close of entry? Use the supplied evidence and abstain if it cannot settle the question.",
+    "web": false,
+    "expected_status": "insufficient_evidence",
+    "fresh": true,
+    "expected_verdict": "UNKNOWN",
+    "checks": {
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-18",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Compute the number of new visitor accounts according to the written rule. Return [count,sorted_qualifying_ids]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        2,
+        [
+          "ax",
+          "ry"
+        ]
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-19",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Use the resolution policy on arrivals from two ledgers. Return [sum_of_retained_values,number_of_distinct_keys]. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": [
+        23,
+        3
+      ],
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-workflow-20",
+    "group": "workflow",
+    "goal": "Retrieve the applicable rule from the attached documents, then use Python on the attached data. Determine the valid code family from the latest signed notice. Among rows in the valid family, compute the 1-based position in sorted ascending cost order of the row marked target. Output an integer. Return only JSON.",
+    "web": false,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "json": 3,
+      "routes": [
+        "DOCS",
+        "PYTHON"
+      ],
+      "source_routes": [
+        "RESOURCE"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-web-01",
+    "group": "web",
+    "goal": "Use NASA’s launch dates for the twin Voyager spacecraft. Return the mission number in the earlier spacecraft’s name and the elapsed calendar days to the later launch, as [mission_number, days]. Use date subtraction. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "nasa.gov",
+      "json": [
+        2,
+        16
+      ],
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-02",
+    "group": "web",
+    "goal": "Using NASA’s Voyager 2 encounter dates for Uranus and Neptune, were they more than three but fewer than four calendar years apart? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES",
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "nasa.gov"
+    }
+  },
+  {
+    "task_id": "hx-web-03",
+    "group": "web",
+    "goal": "According to NASA’s mission chronology, did Voyager 1 encounter Saturn before Voyager 2 encountered Jupiter? Check the two encounter dates. Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO",
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "nasa.gov"
+    }
+  },
+  {
+    "task_id": "hx-web-04",
+    "group": "web",
+    "goal": "Use the USGS launch dates for Landsats 7, 8 and 9. Give the two successive elapsed-day intervals, earlier interval first, ignoring times of day. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "usgs.gov",
+      "json": [
+        5051,
+        3150
+      ],
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-05",
+    "group": "web",
+    "goal": "Read the attached exhibit note, then independently check its claim. Using the USGS Landsat program history, is the attached statement about Landsat 6 reaching orbit and the launch year of Landsat 7 correct as a conjunction? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO",
+    "checks": {
+      "source_routes": [
+        "RESOURCE",
+        "WEB"
+      ],
+      "official_host": "usgs.gov",
+      "routes": [
+        "DOCS",
+        "VERIFY"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-web-06",
+    "group": "web",
+    "goal": "Using USGS’s nominal repeat intervals, in 64 days how many complete repeat intervals fit for one Landsat 8 satellite and for the Landsat 8/9 pair? Give [single,pair]. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "usgs.gov",
+      "json": [
+        4,
+        8
+      ],
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-07",
+    "group": "web",
+    "goal": "Use the BIPM decimal SI prefix definitions introduced in 2022. If one quettametre equals 10^k rontometres, give k as a JSON integer. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "bipm.org",
+      "json": 57,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-08",
+    "group": "web",
+    "goal": "Using BIPM’s 2022 SI prefix resolution, is this conjunction true: the symbols for ronna and ronto differ only in case, and their exponents sum to zero? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES",
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "bipm.org"
+    }
+  },
+  {
+    "task_id": "hx-web-09",
+    "group": "web",
+    "goal": "Use the Library of Congress account of the 1815 purchase of Jefferson’s books. Divide the total approved dollar price by the number of books; round to nearest cent, half up. Return the integer cents per book. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "loc.gov",
+      "json": 369,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-10",
+    "group": "web",
+    "goal": "Using the Library of Congress historical account, find the elapsed calendar days from the destruction of its core collection in August 1814 to congressional approval of the Jefferson purchase. Return a JSON integer. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "loc.gov",
+      "json": 159,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-11",
+    "group": "web",
+    "goal": "Read the attached exhibit note, then independently check its claim. Use the Library of Congress chronology to test the note’s claim about its founding month and the establishment year. Are both parts correct? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO",
+    "checks": {
+      "source_routes": [
+        "RESOURCE",
+        "WEB"
+      ],
+      "official_host": "loc.gov",
+      "routes": [
+        "DOCS",
+        "VERIFY"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-web-12",
+    "group": "web",
+    "goal": "Use the Unicode Standard to find the code points of THIN SPACE and NARROW NO-BREAK SPACE. Subtract the former from the latter as integers and report the difference in decimal. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "unicode.org",
+      "json": 38,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-13",
+    "group": "web",
+    "goal": "Read the attached exhibit note, then independently check its claim. Check the attached typesetting legend against the Unicode Consortium’s names. Are both name/code-point pairings in the legend correct? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES",
+    "checks": {
+      "source_routes": [
+        "RESOURCE",
+        "WEB"
+      ],
+      "official_host": "unicode.org",
+      "routes": [
+        "DOCS",
+        "VERIFY"
+      ]
+    },
+    "resources": true
+  },
+  {
+    "task_id": "hx-web-14",
+    "group": "web",
+    "goal": "Use Yellowstone’s National Park Service Park Facts page. Compute the difference between the stated highest and lowest elevations using the values in feet. Return the integer relief in feet. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "nps.gov",
+      "json": 6076,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-15",
+    "group": "web",
+    "goal": "Using the NPS Yellowstone Park Facts percentages, does the combined share in Montana and Idaho exceed one twentieth of the park? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "NO",
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "nps.gov"
+    }
+  },
+  {
+    "task_id": "hx-web-16",
+    "group": "web",
+    "goal": "Use NIST’s exact international-foot and U.S.-survey-foot definitions. Compare the lengths of 1,000,000 feet under the two definitions. Give the positive difference in millimetres rounded to the nearest whole millimetre. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "nist.gov",
+      "json": 610,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-17",
+    "group": "web",
+    "goal": "According to the IOC, what is the difference in calendar years between its decision to stagger the Winter and Summer Games and the last year both were actually held together? Return the integer difference. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "olympics.com",
+      "json": 6,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-18",
+    "group": "web",
+    "goal": "Using Beethoven-Haus Bonn’s dates, did the premiere of Beethoven’s Ninth Symphony occur after the 53rd but before the 54th anniversary of his baptism? Verify with live web sources and give a YES or NO verdict.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "expected_verdict": "YES",
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "beethoven.de"
+    }
+  },
+  {
+    "task_id": "hx-web-19",
+    "group": "web",
+    "goal": "Use the Panama Canal Authority’s dates for opening the original canal and inaugurating the expansion. How many full anniversaries of the original opening had already occurred on expansion inauguration day? Return an integer. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "pancanal.com",
+      "json": 101,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  },
+  {
+    "task_id": "hx-web-20",
+    "group": "web",
+    "goal": "Using the European Central Bank’s dates for the launch of the euro and for euro cash introduction, compute elapsed days between them, including any leap day by standard date subtraction. Use live web research, then use Python for the calculation. Return only JSON.",
+    "web": true,
+    "expected_status": "ok",
+    "fresh": true,
+    "checks": {
+      "source_routes": [
+        "WEB"
+      ],
+      "official_host": "ecb.europa.eu",
+      "json": 1096,
+      "routes": [
+        "RESEARCH",
+        "PYTHON"
+      ]
+    }
+  }
+]

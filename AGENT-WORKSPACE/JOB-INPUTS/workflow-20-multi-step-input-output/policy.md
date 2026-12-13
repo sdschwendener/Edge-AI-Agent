@@ -1,0 +1,1 @@
+The approved restock threshold is 18 units. Only items with stock strictly below the threshold need restocking.

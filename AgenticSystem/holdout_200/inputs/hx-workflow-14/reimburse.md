@@ -1,0 +1,1 @@
+For each zone sum local charges, including signed adjustments. Exclude external items. Clamp the zone reimbursement to a minimum of 0 and maximum of 18. Include every zone in the charges file.

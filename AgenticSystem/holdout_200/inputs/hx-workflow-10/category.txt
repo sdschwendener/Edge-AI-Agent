@@ -1,0 +1,1 @@
+Add 2 to submitted points for category B and subtract 1 for category A. Retain an entry only if the adjusted result is at least 8.

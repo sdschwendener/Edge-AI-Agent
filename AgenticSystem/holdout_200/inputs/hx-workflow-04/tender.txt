@@ -1,0 +1,1 @@
+Adjusted cost = quoted cost + 2 per late day. Among the least adjusted cost choose the shorter lead time; if still tied choose the alphabetically first ID. Only conforming bids (Y) count.

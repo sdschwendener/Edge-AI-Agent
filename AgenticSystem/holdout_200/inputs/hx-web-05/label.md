@@ -1,0 +1,1 @@
+Draft exhibit caption: Landsat 6 reached its intended orbit, and Landsat 7 launched in 1999.

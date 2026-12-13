@@ -1,0 +1,1 @@
+A verified reading outranks a manual reading even if older. Within the same class, later sequence wins.

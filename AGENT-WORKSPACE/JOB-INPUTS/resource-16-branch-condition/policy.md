@@ -1,0 +1,1 @@
+Same-day review applies to all opened returns with a documented packaging error. No other returns qualify.

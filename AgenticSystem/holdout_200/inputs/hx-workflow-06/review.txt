@@ -1,0 +1,1 @@
+For Q, confirmed rows receive full distance. Unconfirmed rows receive half distance only if distance is at least 10. All other Q rows are excluded.

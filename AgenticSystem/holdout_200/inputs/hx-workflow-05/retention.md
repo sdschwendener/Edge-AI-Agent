@@ -1,0 +1,1 @@
+Purge a file if age in whole days is greater than 10 on the audit day. A hold always prevents purge. Age equals audit day minus creation day.

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve fixture bytes across platforms, including intentionally malformed inputs.
+/AGENT-WORKSPACE/JOB-INPUTS/** -text
+/AgenticSystem/holdout_200/** -text

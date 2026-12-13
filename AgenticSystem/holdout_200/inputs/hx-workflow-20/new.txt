@@ -1,0 +1,1 @@
+Signed notice 7 supersedes notice 6: use family violet. Sort costs ascending; break equal costs by row ID ascending.

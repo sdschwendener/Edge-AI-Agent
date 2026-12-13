@@ -1,0 +1,1 @@
+For amber sessions the inclusive threshold is 9. This is an amber session. The retired blue threshold was 12.

@@ -1,0 +1,1 @@
+Only roster IDs in status active may contribute. Teams in the team roster appear even when inactive or unused. Multiple input rows for an active ID all count.

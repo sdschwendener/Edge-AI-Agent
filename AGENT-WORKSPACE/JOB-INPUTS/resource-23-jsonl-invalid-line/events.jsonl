@@ -1,0 +1,6 @@
+{"event":"shipped","id":1}
+this line is malformed
+[1, 2]
+{"event":"queued","id":2}
+
+{"event":"shipped","id":3}

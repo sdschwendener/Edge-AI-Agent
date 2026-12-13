@@ -1,0 +1,1 @@
+Intact weekday returns: Gate N, extension 604. Broken seals: Gate H, extension 451 unless it is a public holiday. Public holidays use Gate R, extension 318.

@@ -1,0 +1,6 @@
+minute	seq	op	marker
+4	2	add	Q
+1	1	drop	Z
+4	1	drop	Q
+2	1	add	Q
+3	1	add	D

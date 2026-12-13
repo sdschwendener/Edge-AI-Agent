@@ -1,0 +1,1 @@
+Site threshold is 20 points. A site fails if any measurement is below 20. Shortfall is 20 minus its lowest value.

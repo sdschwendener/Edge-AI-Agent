@@ -1,0 +1,1 @@
+Use minute-from-midnight times. The signed entry window is [420,450), with the start included and end excluded. The old window [430,460) was withdrawn.
