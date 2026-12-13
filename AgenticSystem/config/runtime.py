@@ -78,6 +78,7 @@ class SolveResult(BaseModel):
     elapsed_s: float = 0
     value: object = None
     artifact: str | None = None
+    warnings: list[str] = []
     requested_output: str | None = None
     resource_shard: str | None = None
     resource_path: str | None = None
@@ -217,6 +218,7 @@ class Params(BaseModel):
     deep_read_urls: int    = 1
     http_timeout: int      = 5
     search_timeout: int    = 15
+    job_timeout: float     = 3600
     llm_timeout: int       = 30
     retries: int           = 1
 

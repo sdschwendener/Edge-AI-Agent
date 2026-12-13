@@ -9,7 +9,7 @@ from openai.resources.chat.completions import Completions
 
 from config.runtime import P
 from config.resources import _dedup_headers
-from agent import build_solver
+from agent import build_solver, Coder, Researcher
 
 
 class RepairAndHeaderTests(unittest.TestCase):
@@ -31,6 +31,28 @@ class RepairAndHeaderTests(unittest.TestCase):
                 replies.append(SimpleNamespace(choices=[SimpleNamespace(message=message)], usage=None))
         with patch.object(Completions, "create", side_effect=replies):
             return self.engine.run(goal, **options)
+
+    def test_incomplete_resources_are_reported(self):
+        folder = Path(P.resources_dir) / "inputs"
+        folder.mkdir(parents=True)
+        (folder / "data.csv").write_text("qty\n3,extra\n")
+        (folder / "broken.json").write_text("{")
+        (folder / "rows.jsonl").write_text('{"qty":3}\ninvalid\n')
+        result = self.solve("Return three", [("print(3)", "ACCEPT")], resources="inputs")
+        self.assertEqual(result.status, "ok")
+        self.assertEqual({w.split(":")[0] for w in result.warnings}, {"data.csv", "broken.json", "rows.jsonl"})
+
+    def test_oversized_stdout_is_rejected_before_whitespace_stripping(self):
+        message = SimpleNamespace(content="print(' ' * 2000000 + 'ok')")
+        with patch.object(Coder, "query", return_value=SimpleNamespace(choices=[SimpleNamespace(message=message)])):
+            result = Coder().run("Print a large answer")
+        self.assertFalse(result.ok)
+        self.assertIn("exceeds", result.error)
+
+    def test_expired_research_budget_skips_page(self):
+        with patch("agents.researcher.urlopen") as fetch:
+            self.assertEqual(Researcher()._read_url("https://example.org", "test", 0), [])
+            fetch.assert_not_called()
 
     def test_header_allocation(self):
         cases = [

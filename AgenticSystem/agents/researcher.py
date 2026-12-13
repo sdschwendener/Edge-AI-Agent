@@ -63,12 +63,15 @@ class Researcher:
                 time.sleep(attempt + 1)
         return []
 
-    def _read_url(self, url: str, query: str = "") -> list[str]:
+    def _read_url(self, url: str, query: str, deadline: float) -> list[str]:
         if not url.startswith(("http://", "https://")):
             return []
         try:
             req = Request(url, headers={"User-Agent": "Mozilla/5.0 AgenticSystem/1.0"})
-            with urlopen(req, timeout=self.http_timeout) as resp:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                return []
+            with urlopen(req, timeout=min(self.http_timeout, remaining)) as resp:
                 if "text" not in resp.headers.get("Content-Type", "").lower():
                     return []
                 raw = resp.read(131072).decode("utf-8", errors="ignore")
@@ -82,7 +85,7 @@ class Researcher:
     def search(self, queries: list[str], use_cache: bool = True, question: str = "") -> tuple[str, list[str]]:
         workers = max(1, min(len(queries), getattr(self.backend, "max_workers", 4)))
         pool = ThreadPoolExecutor(max_workers=workers)
-        deadline = time.monotonic() + max(self.search_timeout, len(queries) * (self.http_timeout + 2))
+        deadline = time.monotonic() + self.search_timeout
         try:
             futs = [pool.submit(self._fetch, q, use_cache) for q in queries]
             batches, failures = [], []
@@ -108,7 +111,7 @@ class Researcher:
         rank_query = question or " ".join(queries)
         ranked = rank_passages(rank_query, passages)
         if self.deep_read_urls > 0 and ranked:
-            extra = [(url, title, chunk) for url, title, _ in ranked[:self.deep_read_urls] for chunk in self._read_url(url, rank_query)]
+            extra = [(url, title, chunk) for url, title, _ in ranked[:self.deep_read_urls] for chunk in self._read_url(url, rank_query, deadline)]
             if extra:
                 ranked = rank_passages(rank_query, [*ranked, *extra])
         return pack_passages(ranked, self.max_context_chars, strip_fragment=True)

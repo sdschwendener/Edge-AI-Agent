@@ -275,6 +275,7 @@ class WorkflowEngine:
                     raise ValueError("Unexpected or duplicate columns")
                 bundle = load_resource_shard(res.resource_shard, P.resources_dir, P.resource_cache, P.ocr_url, cache=self.resource_cache) if res.resource_shard else None
                 if bundle:
+                    res.warnings = bundle["warnings"]
                     res.resource_shard = bundle["shard"]
                     res.resource_path = str(Path(P.resources_dir) / bundle["shard"])
                     res.resource_hash = bundle["shard_hash"]

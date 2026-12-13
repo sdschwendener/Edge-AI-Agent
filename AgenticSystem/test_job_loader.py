@@ -107,6 +107,21 @@ class LoaderTests(unittest.TestCase):
         self.assertEqual(self.client.get("/requests/missing").status_code, 404)
         self.assertFalse(self.batches)
 
+    def test_timeout_then_reconcile_without_resubmitting(self):
+        self.replies = [{"tasks": [{"goal": "Count"}]}]
+        with patch.object(loader.P, "job_timeout", 0.05):
+            rid = self.submit("Count")
+            row = self.wait(rid, "handoff_unknown")
+        self.assertIn("No completion", row["detail"])
+        event = {"job_id": row["job_id"], "status": "partial", "counts": {"insufficient_evidence": 1}}
+        (self.root / "jobs.jsonl").write_text(json.dumps(event) + "\n")
+        with TestClient(loader.create_app(httpx.MockTransport(self.upstream))) as client:
+            self.client = client
+            recovered = self.wait(rid, "partial")
+            self.assertEqual(recovered["counts"], event["counts"])
+            self.assertNotIn("detail", recovered)
+        self.assertEqual(len(self.batches), 1)
+
     def test_lost_receipt_stops_queue(self):
         self.drop = True
         self.replies = [{"tasks": [{"goal": "Count"}]}]

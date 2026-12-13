@@ -82,7 +82,20 @@ Paths below are relative to `AGENT-WORKSPACE/`.
 | `JOB-PRODUCTS/<task_id>/<run_id>/` | Published CSV, Markdown and text files. |
 | `JOB-RESOURCES/<job_id>/` | Per-job `run.jsonl` and `trace.jsonl`. |
 | `JOB-RESOURCES/eval/<eval_id>/` | Combined `eval_run.jsonl` and `eval_trace.jsonl` for one eval submission. |
-| `jobs.jsonl` | Job transitions. The latest entry for a job ID gives its queue status. Individual task outcomes are in the run log. |
+| `jobs.jsonl` | Job transitions, task counts and the path to the answer file. |
+| `requests.jsonl` | Local loader history including request text. Protect this file like the inputs. |
+| `JOB-RESOURCES/<job_id>/answers.json` | Ordered task results, warnings, source references and artifact paths. |
+
+A batch is `complete` when all tasks succeed, `failed` for a batch exception or all errors,
+and `partial` otherwise, including insufficient evidence. Batch exceptions may prevent export.
+Run one agent and one loader per workspace. Restarting the agent marks unfinished jobs failed.
+After a one-hour wait (`P.job_timeout`), the loader pauses with `handoff_unknown`.
+Check the agent and journal before restarting the loader. It resumes monitoring known job IDs
+without resubmitting work. Requests interrupted before dispatch require resubmission.
+For missing receipts, verify that the original job is no longer running before retrying.
+
+Use trusted inputs only. The Linux child process limits memory and output file sizes,
+but generated Python still runs with the agent user's permissions.
 
 The planning documents under `docs/planning/` predate the workspace rename
 and describe some proposed features. Use the paths above for this version.

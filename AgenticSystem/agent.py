@@ -2,6 +2,7 @@
 # pip install nvtop openai ddgs
 # source ~/Documents/.venv/bin/activate
 
+from collections import Counter
 from contextlib import ExitStack
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from shutil import copyfileobj
@@ -114,14 +115,25 @@ def process_job(job_id, tasks, journal, eval_id=None):
         if all({"expected_status", "group", "task_id"} <= task.keys() for task in tasks):
             from work import score_batch
             score_batch(tasks, results, journal_path=run_path)
+        fields = {"task_id", "run_id", "question", "status", "final_output", "value", "sources", "artifact", "warnings"}
+        answers = [r.model_dump(mode="json", include=fields) for r in results]
+        job_dir.mkdir(parents=True, exist_ok=True)
+        export = job_dir / "answers.json"
+        temp = export.with_suffix(".tmp")
+        temp.write_text(json.dumps(answers, ensure_ascii=False), encoding="utf-8")
+        temp.replace(export)
     except Exception as exc:
         journal.append({"job_id": job_id, "status": "failed", "error": str(exc)})
     else:
-        journal.append({"job_id": job_id, "status": "complete"})
+        counts = Counter(r.status for r in results)
+        status = "complete" if counts["ok"] == len(tasks) else "partial"
+        if counts["error"] == len(tasks):
+            status = "failed"
+        journal.append({"job_id": job_id, "status": status, "counts": dict(counts), "answers": str(export)})
 
 
 def serve(address=("127.0.0.1", 8765), journal_path=WORKSPACE_DIR / "jobs.jsonl"):
-    journal = JSONLCache(str(journal_path), load_existing=False)
+    journal = JSONLCache(str(journal_path), key_field="job_id")
 
     class JobHandler(BaseHTTPRequestHandler):
         timeout = 10
@@ -155,6 +167,8 @@ def serve(address=("127.0.0.1", 8765), journal_path=WORKSPACE_DIR / "jobs.jsonl"
             self.wfile.write(json.dumps({"job_id": job_id, "task_count": len(tasks)}).encode())
 
     with HTTPServer(address, JobHandler) as server, ThreadPoolExecutor(max_workers=1) as worker:
+        for stale in journal.query(status="pending"):
+            journal.append({"job_id": stale["job_id"], "status": "failed", "error": "Agent restarted before completion"})
         print(f"Agent listening at http://{address[0]}:{server.server_port}/jobs", flush=True)
         try:
             server.serve_forever()

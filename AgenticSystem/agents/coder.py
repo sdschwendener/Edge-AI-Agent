@@ -1,4 +1,5 @@
 import dis
+from tempfile import TemporaryFile
 from types import CodeType
 
 from config.runtime import *
@@ -7,15 +8,15 @@ ALLOWED_IMPORTS = {"json", "math", "statistics", "decimal", "datetime", "fractio
 BLOCKED_NAMES   = {"eval", "exec", "compile", "open", "__import__", "input", "breakpoint", "globals", "locals", "vars", "getattr", "setattr", "delattr"}
 BLOCKED_ATTRS   = {"sys", "os", "io", "codecs", "builtins", "importlib", "subprocess", "modules"}
 
-def _limit_mem():
-    try:
-        import resource
-        _, hard = resource.getrlimit(resource.RLIMIT_AS)
-        cap = 512 * 1024 * 1024
-        soft = cap if hard in (-1, resource.RLIM_INFINITY) else min(cap, hard)
-        resource.setrlimit(resource.RLIMIT_AS, (soft, hard))
-    except Exception:
-        pass
+# Apply limits in the child interpreter, avoiding preexec_fn in the threaded worker.
+_LIMITS = """
+import resource
+for kind, cap in ((resource.RLIMIT_AS, 512 * 1024 * 1024), (resource.RLIMIT_FSIZE, 1024 * 1024)):
+    soft, hard = resource.getrlimit(kind)
+    limit = cap if soft == resource.RLIM_INFINITY else min(soft, cap)
+    resource.setrlimit(kind, (limit, limit))
+del resource, kind, cap, soft, hard, limit
+""" if os.name == "posix" else ""
 
 class Coder:
     def __init__(self, url=None, model=None, think=None):
@@ -125,22 +126,28 @@ class Coder:
                     )
             if not err:
                 try:
-                    p = subprocess.run(
-                        [sys.executable, "-I", "-c", prelude + code],
-                        input=payload,
-                        capture_output=True,
-                        text=True,
-                        timeout=self.code_timeout,
-                        preexec_fn=_limit_mem if os.name == "posix" else None,
-                    )
-                    out = p.stdout.strip()
+                    with TemporaryFile() as stdout, TemporaryFile() as stderr:
+                        p = subprocess.run(
+                            [sys.executable, "-I", "-c", _LIMITS + prelude + code],
+                            input=payload,
+                            stdout=stdout,
+                            stderr=stderr,
+                            text=True,
+                            timeout=self.code_timeout,
+                        )
+                        stdout.seek(0)
+                        stderr.seek(0)
+                        raw = stdout.read(1024 * 1024)
+                        out = raw.decode("utf-8", errors="replace").strip()
+                        error = stderr.read(4096).decode("utf-8", errors="replace").strip()
                     event("python_exit", attempt=i, returncode=p.returncode, stdout=out[:P.max_context_chars])
-                    if p.returncode != 0 or not out:
-                        err = (p.stderr.strip() or "No output printed to stdout")[-400:]
-                    elif len(out) > (max(P.max_context_chars, 65536) if validate else P.max_context_chars):
+                    limit = max(P.max_context_chars, 65536) if validate else P.max_context_chars
+                    if len(raw) >= 1024 * 1024 or len(out) > limit:
                         err = "Printed output exceeds the configured limit"
                         event("code_rejected", attempt=i, reason=err)
                         break
+                    elif p.returncode != 0 or not out:
+                        err = (error or "No output printed to stdout")[-400:]
                     else:
                         if check := validate or check_answer:
                             try:

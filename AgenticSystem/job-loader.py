@@ -18,7 +18,7 @@ from pydantic import BaseModel, ConfigDict, Field, StringConstraints, TypeAdapte
 
 from config.resources import DOC_EXTS, TABLE_EXTS, MAX_RESOURCE_BYTES, MAX_RESOURCE_FILES
 from config.resources import _parse_doc_sections, _parse_table_file
-from config.runtime import P, WORKSPACE_DIR, first_choice, model_options
+from config.runtime import JSONLCache, P, WORKSPACE_DIR, first_choice, model_options
 
 LOADER = "http://127.0.0.1:8766/requests"
 AGENT = "http://127.0.0.1:8765/jobs"
@@ -170,15 +170,36 @@ async def terminal(journal, offset, job_id):
                         break
                     offset += len(line)
                     event = json.loads(line)
-                    if event["job_id"] == job_id and event["status"] in ("complete", "failed"):
+                    if event["job_id"] == job_id and event["status"] in ("complete", "partial", "failed"):
                         return event
         await asyncio.sleep(0.25)
 
 
 def create_app(transport=None):
     queue = asyncio.Queue()
-    records = {}
+    history = JSONLCache(str(WORKSPACE_DIR / "requests.jsonl"), key_field="request_id")
+    journal = WORKSPACE_DIR / "jobs.jsonl"
+    records = {r["request_id"]: r for r in history.query()}
+    for record in records.values():
+        if record["status"] in ("pending", "handoff_unknown") and "job_id" in record:
+            record["status"] = "pending"
+            queue.put_nowait((record, []))
+        elif record["status"] in ("queued", "planning"):
+            record["status"] = "interrupted"
+        elif record["status"] == "dispatching":
+            record["status"] = "handoff_unknown"
     paused_by = None
+
+    async def monitor(record, offset):
+        job_id = record["job_id"]
+        try:
+            event = await asyncio.wait_for(terminal(journal, offset, job_id), P.job_timeout)
+        except TimeoutError:
+            raise TimeoutError(f"No completion for {job_id} after {P.job_timeout}s")
+        record.pop("detail", None)
+        record.update({k: event[k] for k in ("status", "counts", "answers") if k in event})
+        if "error" in event:
+            record["detail"] = event["error"]
 
     async def worker():
         nonlocal paused_by
@@ -187,8 +208,11 @@ def create_app(transport=None):
                                 timeout=P.llm_timeout, http_client=client)
             while True:
                 record, names = await queue.get()
-                record["status"] = "planning"
                 try:
+                    if "job_id" in record:
+                        await monitor(record, 0)
+                        continue
+                    record["status"] = "planning"
                     plan = await decompose(model, record, names)
                     if isinstance(plan, Clarification):
                         record.update(status="clarification_required", detail=plan.clarification)
@@ -198,9 +222,9 @@ def create_app(transport=None):
                         record.update(status="clarification_required", detail="Allow web research or revise the request.")
                         continue
                     record["task_ids"] = [t["task_id"] for t in tasks]
-                    journal = WORKSPACE_DIR / "jobs.jsonl"
                     offset = journal.stat().st_size if journal.exists() else 0
                     record["status"] = "dispatching"
+                    history.append(record)
                     response = await client.post(AGENT, json=tasks)
                     response.raise_for_status()
                     receipt = response.json()
@@ -209,10 +233,8 @@ def create_app(transport=None):
                             or type(receipt["task_count"]) is not int or receipt["task_count"] != len(tasks)):
                         raise ValueError("Invalid agent receipt")
                     record.update(status="pending", job_id=job_id, task_count=len(tasks))
-                    event = await terminal(journal, offset, job_id)
-                    record.update(status=event["status"])
-                    if "error" in event:
-                        record["detail"] = event["error"]
+                    history.append(record)
+                    await monitor(record, offset)
                 except Exception as exc:
                     rejected = isinstance(exc, httpx.HTTPStatusError) and exc.response.is_client_error
                     unsent = isinstance(exc, (httpx.ConnectError, httpx.ConnectTimeout))
@@ -224,6 +246,8 @@ def create_app(transport=None):
                         record.update(status="handoff_unknown", detail=str(exc))
                         return
                     record.update(status="failed", detail=str(exc))
+                finally:
+                    history.append(record)
 
     @asynccontextmanager
     async def lifespan(app):
@@ -246,6 +270,7 @@ def create_app(transport=None):
         rid = uuid4().hex
         names = await asyncio.to_thread(stage, Path(P.resources_dir) / rid, files)
         record = {"request_id": rid, "request": request, "allow_web": allow_web, "status": "queued"}
+        history.append(record)
         records[rid] = record
         queue.put_nowait((record, names))
         return {"request_id": rid, "status": "queued"}

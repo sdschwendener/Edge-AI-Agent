@@ -117,7 +117,7 @@ def _dedup_headers(raw_headers) -> list[str]:
         headers.append(name if count == 1 else f"{name}_{count}")
     return headers
 
-def _parse_table_file(fpath: Path) -> dict[str, tuple[list[str], list[dict]]]:
+def _parse_table_file(fpath: Path, warnings=None) -> dict[str, tuple[list[str], list[dict]]]:
     ext = fpath.suffix.lower()
     if ext in {".csv", ".tsv"}:
         with open(fpath, encoding="utf-8-sig", errors="replace", newline="") as stream:
@@ -125,6 +125,8 @@ def _parse_table_file(fpath: Path) -> dict[str, tuple[list[str], list[dict]]]:
         if not raw:
             return {}
         headers = _dedup_headers(raw[0])
+        if warnings is not None and any(len(row) > len(headers) for row in raw[1:]):
+            warnings.append(f"{fpath.name}: ignored cells beyond the header width")
         return {"": (headers, [{h: _coerce_cell(r[i] if i < len(r) else "") for i, h in enumerate(headers)} for r in raw[1:]])}
     if ext == ".xlsx":
         import openpyxl
@@ -142,13 +144,18 @@ def _parse_table_file(fpath: Path) -> dict[str, tuple[list[str], list[dict]]]:
         return out
     if ext == ".jsonl":
         rows = []
+        skipped = 0
         for line in fpath.read_text(encoding="utf-8", errors="ignore").splitlines():
             try:
                 rec = json.loads(line) if line.strip() else None
             except json.JSONDecodeError:
-                continue
+                rec = None
             if isinstance(rec, dict):
                 rows.append({k: _coerce_cell(v) for k, v in rec.items()})
+            elif line.strip():
+                skipped += 1
+        if skipped and warnings is not None:
+            warnings.append(f"{fpath.name}: skipped {skipped} invalid JSONL records")
         return {"": (list(dict.fromkeys(k for r in rows for k in r)), rows)} if rows else {}
     data = json.loads(fpath.read_text(encoding="utf-8", errors="ignore"))
     if isinstance(data, list) and data and all(isinstance(r, dict) for r in data):
@@ -183,13 +190,14 @@ def load_resource_shard(shard: str, base_dir: str | None = None, cache_path: str
 
     cache = cache if cache is not None else JSONLCache(P.resource_cache if cache_path is None else cache_path, key_field="cache_key")
     chunks, tables, doc_notes, table_notes, digest_items = [], {}, [], [], []
+    warnings = []
     for rel, fpath in files:
         fhash = sha256(fpath.read_bytes()).hexdigest()
         digest_items.append([rel, fhash])
         uri_base = f"res://{quote(f'{shard_rel}/{rel}', safe='/')}"
         ext = fpath.suffix.lower()
         try:
-            parsed_table = _parse_table_file(fpath) if ext in TABLE_EXTS else {}
+            parsed_table = _parse_table_file(fpath, warnings) if ext in TABLE_EXTS else {}
             if parsed_table:
                 sheets = list(parsed_table)
                 first_cols, first_rows = parsed_table[sheets[0]]
@@ -208,6 +216,8 @@ def load_resource_shard(shard: str, base_dir: str | None = None, cache_path: str
                 sections = [tuple(s) for s in hit["sections"]]
             else:
                 sections, ocr_failed = _parse_doc_sections(fpath, rel, ocr_url)
+                if ocr_failed:
+                    warnings.append(f"{rel}: incomplete OCR")
                 if sections and not ocr_failed:
                     cache.append({"cache_key": ckey, "file": rel, "sections": [list(s) for s in sections]})
             if sections:
@@ -216,7 +226,10 @@ def load_resource_shard(shard: str, base_dir: str | None = None, cache_path: str
                     title = f"{rel} ({loc})" if loc else rel
                     chunks.append((uri, title, body))
                 doc_notes.append(f"{rel} ({len(sections)} chunks)")
+            else:
+                warnings.append(f"{rel}: no readable content")
         except Exception as exc:
+            warnings.append(f"{rel}: unable to parse ({type(exc).__name__})")
             event("resource_parse_error", file=rel, error=str(exc))
 
     if not chunks and not tables:
@@ -227,7 +240,7 @@ def load_resource_shard(shard: str, base_dir: str | None = None, cache_path: str
     if table_notes:
         lines.append("- TABLES (use load_table(name, sheet=None) in PYTHON): " + "; ".join(table_notes))
     shard_hash = sha256(json.dumps([shard_rel, digest_items, bool(ocr_url)]).encode()).hexdigest()
-    return {"shard": shard_rel, "shard_hash": shard_hash, "chunks": chunks, "tables": tables, "manifest": "\n".join(lines)[:min(2400, max(900, P.max_context_chars // 2))]}
+    return {"warnings": warnings, "shard": shard_rel, "shard_hash": shard_hash, "chunks": chunks, "tables": tables, "manifest": "\n".join(lines)[:min(2400, max(900, P.max_context_chars // 2))]}
 
 def make_docs_worker(chunks: list[tuple[str, str, str]]):
     def _docs(task: str, ctx: str = "", use_cache: bool = True) -> StepResult:
